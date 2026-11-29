@@ -1,1 +1,27 @@
-
+# Private or confidential: never commit
+*.aar
+*.pdf
+!docs/presentation.pdf
+*.zip
+*.apk
+*.mp3
+.env
+*.key
+*.jks
+*.keystore
+local.properties
+data/
+logs/*
+!logs/.gitkeep
+!logs/simulated_*
+# Generated
+.venv/
+__pycache__/
+*.pyc
+.gradle/
+build/
+.idea/
+*.backup*
+*.before_revert
+*.removed
+backend_backup*/
